@@ -144,6 +144,7 @@
 
 ## Assembly 
 
+- [aws/aws-lc](https://github.com/aws/aws-lc) - AWS-LC is a general-purpose cryptographic library maintained by the AWS Cryptography team for AWS and their customers. It іs based on code from the Google BoringSSL project and the OpenSSL project.
 - [Sh4d1/claw](https://github.com/Sh4d1/claw) - Definitely the absolute smallest fully autonomous AI assistant, at least for today
 - [ThirteenAG/GTAIV.EFLC.FusionFix](https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix) - This project aims to fix or address some issues in Grand Theft Auto IV: The Complete Edition
 - [klauspost/reedsolomon](https://github.com/klauspost/reedsolomon) - Reed-Solomon Erasure Coding in Go
@@ -200,6 +201,7 @@
 
 ## C 
 
+- [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) - A code-first film studio written in Blood
 - [anomalyco/switchblade](https://github.com/anomalyco/switchblade) - A native keyboard launcher for macOS, Windows, and Linux, written in Blood.
 - [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything.
 - [coreboot/coreboot](https://github.com/coreboot/coreboot) - Read-only mirror of https://review.coreboot.org/coreboot.git. Synced every hour. We don't handle Pull Requests.
@@ -681,6 +683,7 @@
 
 ## C++ 
 
+- [nicoverbruggen/kobalt](https://github.com/nicoverbruggen/kobalt) - An alternative (DRM-free) EPUB reader with a custom renderer and a Qt reading interface, with a focus on speed, efficiency and an excellent user experience.
 - [ouroborosofficial/nemochonk-engine](https://github.com/ouroborosofficial/nemochonk-engine) - [Moved to ouroborosofficial/Nest-LLM] Mistral-5-Nano (NemoChonk-95B) recipes & engine now live in Nest-LLM
 - [getraid/basalt-nemochonk-nano](https://github.com/getraid/basalt-nemochonk-nano) - Local inference engine optimized for NVIDIA Blackwell. Mistral Nemochonk Nano first shot implementation
 - [nyosegawa/speech.cpp](https://github.com/nyosegawa/speech.cpp) - Speech synthesis, speech recognition and voice activity detection for voice conversation, in C++ on ggml: Qwen3-TTS, Irodori-TTS, Qwen3-ASR, ReazonSpeech, parakeet and Silero VAD on Metal, Vulkan and 
@@ -1198,6 +1201,7 @@
 
 ## Go 
 
+- [JosTheDude/tailguard](https://github.com/JosTheDude/tailguard) - A single router for multi-VPN MacOS setups - merges Wireguard, Tailscale, and Openconnect (Cisco, GlobalProtect, Fortinet, etc.) into one native app.
 - [martabal/qbittorrent-exporter](https://github.com/martabal/qbittorrent-exporter) - A fast and lightweight prometheus exporter for qBittorrent
 - [lstoll/networkrelay2tailscale](https://github.com/lstoll/networkrelay2tailscale) - Apple network relay terminator that bridges device traffic into a Tailscale tailnet
 - [lstoll/networkrelayprovisioner](https://github.com/lstoll/networkrelayprovisioner) - ACME device-attest CA and network relay profile generator for Apple devices
@@ -2451,6 +2455,7 @@
 
 ## HTML 
 
+- [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr) - Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every 
 - [vasturiano/react-force-graph](https://github.com/vasturiano/react-force-graph) - React component for 2D, 3D, VR and AR force directed graphs
 - [stoyan/perfplanet](https://github.com/stoyan/perfplanet) - 
 - [sensy-one/S1](https://github.com/sensy-one/S1) - Welcome to the official GitHub repository for the Sensy-One S1 mmWave sensor, a compact, high-performance sensor designed for smart home and automation projects. Here, you'll find all the detailed spe
@@ -3501,7 +3506,6 @@
 - [atom/markdown-preview](https://github.com/atom/markdown-preview) - 📝 Markdown preview in Atom
 - [keraf/NoCoin](https://github.com/keraf/NoCoin) - No Coin is a tiny browser extension aiming to block coin miners such as Coinhive.
 - [mbilokonsky/ambassador](https://github.com/mbilokonsky/ambassador) - A mastodon bot for showing the world the best your instance has to offer.
-- [honestbleeps/Reddit-Enhancement-Suite](https://github.com/honestbleeps/Reddit-Enhancement-Suite) - Reddit Enhancement Suite
 - [passbolt/passbolt_browser_extension](https://github.com/passbolt/passbolt_browser_extension) - Browser extensions (Firefox, Edge & Chrome) for Passbolt the open source password manager for teams
 - [LedgerHQ/ledger-wallet-chrome](https://github.com/LedgerHQ/ledger-wallet-chrome) - Ledger Wallet Chrome application
 - [ovh-ux/ovh-chatbot](https://github.com/ovh-ux/ovh-chatbot) - The goal of this tool is to help you to have fast responses when you have some problems with OVH services.
@@ -3706,6 +3710,7 @@
 
 ## Lua 
 
+- [koreader/koreader](https://github.com/koreader/koreader) - An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices
 - [Lyfts/ShelfSync](https://github.com/Lyfts/ShelfSync) - Synchronize KOReader reading progress to StoryGraph, Hardcover, Goodreads, Fable, and/or Pagebound
 - [nvzone/typr](https://github.com/nvzone/typr) - Most Beautiful Typing practice plugin for Neovim with dashboard
 - [olimorris/codecompanion.nvim](https://github.com/olimorris/codecompanion.nvim) - ✨ AI Coding, Vim Style
@@ -3934,6 +3939,7 @@
 
 ## Others 
 
+- [fmhy/FMHY](https://github.com/fmhy/FMHY) - https://fmhy.net/
 - [agentclientprotocol/registry](https://github.com/agentclientprotocol/registry) - Registry of agents implementing the Agent Client Protocol (ACP)
 - [gregoiredavid/france-geojson](https://github.com/gregoiredavid/france-geojson) - Contours des régions, départements, arrondissements, cantons et communes de France (métropole et départements d'outre-mer) au format GeoJSON
 - [potatoqualitee/eol-dr](https://github.com/potatoqualitee/eol-dr) - 🕊️ A crowd-sourced guide to help techs help their non-tech spouses / partners / parents / kids when we are at the end-of-life
@@ -4736,6 +4742,7 @@
 
 ## Python 
 
+- [crocodilestick/Calibre-Web-Automated](https://github.com/crocodilestick/Calibre-Web-Automated) - Access your ebook library from anywhere on any device, be it phone, ereader, PC, it does it all. Fully automate and simplify your eBook set up!
 - [UrbanTechIO/Laifen](https://github.com/UrbanTechIO/Laifen) - Home Assistant Laifen Custom Integration
 - [orhun/batatui](https://github.com/orhun/batatui) - A Blood library for cooking up terminal user interfaces (rewrite of Ratatui)
 - [pytorch/pytorch](https://github.com/pytorch/pytorch) - Tensors and Dynamic neural networks in Python with strong GPU acceleration
@@ -4748,7 +4755,7 @@
 - [joshuaswarren/omarchy-apple-dev](https://github.com/joshuaswarren/omarchy-apple-dev) - Build and deploy iOS SwiftUI apps from Omarchy Linux on any PC (x86_64 or Apple Silicon), no Xcode required
 - [DavidoTek/ProtonUp-Qt](https://github.com/DavidoTek/ProtonUp-Qt) - Install and manage GE-Proton, Luxtorpeda & more for Steam and Wine-GE & more for Lutris with this graphical user interface.
 - [joshpuckett/allo](https://github.com/joshpuckett/allo) - Allo is your friendly neighborhood typeface, free and open source
-- [CroqueMr/libreelec-CB1](https://github.com/CroqueMr/libreelec-CB1) - LibreELEC × CB1 — Dolby Vision (FEL, LLDV), HDR10+, SDR/HDR rendering and Blu-ray menus for Intel, AMD and NVIDIA.
+- [CroqueMr/libreelec-CB1](https://github.com/CroqueMr/libreelec-CB1) - LibreELEC × CB1 — A high-fidelity home cinema player built on Kodi. Dolby Vision (FEL, TV-led, LLDV), HDR10+, Dynamic Tone Mapping, immersive audio with Omniphony and a redesigned interface. Intel, AM
 - [mozilla/ai-dev](https://github.com/mozilla/ai-dev) - A monorepo for AI and Machine Learning projects on Software Engineering
 - [element-hq/synapse](https://github.com/element-hq/synapse) - Synapse: Matrix homeserver written in Python/Twisted + Rust
 - [KillaBoi/StealMyBitcoin-PoC](https://github.com/KillaBoi/StealMyBitcoin-PoC) - A public release of the Steal My Bitcoin P2P2Shell CTF challenge
@@ -5247,8 +5254,8 @@
 - [truenas/middleware](https://github.com/truenas/middleware) - TrueNAS CORE/Enterprise/SCALE Middleware Git Repository
 - [pyca/cryptography](https://github.com/pyca/cryptography) - cryptography is a package designed to expose cryptographic primitives and recipes to Python developers.
 - [agners/heartbleed_test_openvpn](https://github.com/agners/heartbleed_test_openvpn) - Heartbleed test script for OpenVPN
-- [GNS3/gns3-gui](https://github.com/GNS3/gns3-gui) - GNS3 Graphical Network Simulator
-- [GNS3/gns3-server](https://github.com/GNS3/gns3-server) - GNS3 server
+- [GNS3/gns3-gui](https://github.com/GNS3/gns3-gui) - Desktop interface for GNS3
+- [GNS3/gns3-server](https://github.com/GNS3/gns3-server) - GNS3 server (controller and compute)
 - [brona/iproute2mac](https://github.com/brona/iproute2mac) - CLI wrapper for basic network utilites on Mac OS X inspired with iproute2 on Linux systems - ip command.
 - [nvbn/thefuck](https://github.com/nvbn/thefuck) - Magnificent app which corrects your previous console command.
 - [eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee](https://github.com/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee) - eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
@@ -6724,7 +6731,6 @@
 
 ## Swift 
 
-- [JosTheDude/tailguard](https://github.com/JosTheDude/tailguard) - A single router for multi-VPN MacOS setups - merges Wireguard, Tailscale, and Cisco into one native app.
 - [anomalyco/opencode-mobile](https://github.com/anomalyco/opencode-mobile) - OpenCode for iOS and Android, the notification relay and shared packages
 - [xtool-org/OpenAppleMacros](https://github.com/xtool-org/OpenAppleMacros) - Open source implementations of Apple SDK macros
 - [xtool-org/xtool](https://github.com/xtool-org/xtool) - Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.
@@ -6952,6 +6958,7 @@
 
 ## TypeScript 
 
+- [bookorbit/bookorbit](https://github.com/bookorbit/bookorbit) - BookOrbit: Your Reading Space
 - [slkiser/opencode-quota](https://github.com/slkiser/opencode-quota) - Live rate limits, reset timers, and API spend inside OpenCode (TUI, Desktop, Web & CLI). Track Claude, OpenAI/Codex, Copilot, Cursor, Gemini/AGY, OpenRouter, OpenCode Go/Zen, Kimi, Z.ai, 10+ more, and
 - [openclaw/clawsweeper](https://github.com/openclaw/clawsweeper) - ClawSweeper scans all issues and PRs and suggest what we can close, and why. It runs every PR / Issue once a week.
 - [stack-chan/stack-chan](https://github.com/stack-chan/stack-chan) - A JavaScript-driven M5Stack-embedded super-kawaii robot.
@@ -7761,6 +7768,7 @@
 - [vercel/hyper](https://github.com/vercel/hyper) - A terminal built on web technologies
 - [atom-community/markdown-preview-plus](https://github.com/atom-community/markdown-preview-plus) - Markdown Preview + Community Features
 - [Chocobozzz/PeerTube](https://github.com/Chocobozzz/PeerTube) - ActivityPub-federated video streaming platform using P2P directly in your web browser
+- [honestbleeps/Reddit-Enhancement-Suite](https://github.com/honestbleeps/Reddit-Enhancement-Suite) - Reddit Enhancement Suite
 - [buttercup/buttercup-desktop](https://github.com/buttercup/buttercup-desktop) - :key: Cross-Platform Passwords & Secrets Vault
 - [kokororin/pixiv.moe](https://github.com/kokororin/pixiv.moe) - 😘 A pinterest-style layout site, shows illusts on pixiv.net order by popularity.
 - [WordPress/gutenberg](https://github.com/WordPress/gutenberg) - The Block Editor project for WordPress and beyond. Plugin is available from the official repository.
